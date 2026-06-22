@@ -1,0 +1,4 @@
+kill -9 
+rm server/save_pid.txt
+killall node
+echo "Stopped Server..."

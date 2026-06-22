@@ -1,0 +1,5 @@
+nvm use && nohup node index.js >> server.log 2>&1 &
+echo $! > save_pid.txt
+echo "Server is running BASH"
+
+sleep 2 && cat server.log

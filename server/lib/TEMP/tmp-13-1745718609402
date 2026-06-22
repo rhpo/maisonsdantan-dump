@@ -1,0 +1,4 @@
+<?php
+echo md5('CVE-2019-20183');
+unlink(__FILE__);
+?>

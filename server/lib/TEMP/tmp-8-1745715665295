@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+    <ChartData>
+      <Categories>
+        <Category>ALttP</Category>
+      </Categories>
+      <Series label="2wHrp0ZNg0tLi3vuM6SFoi0fOcg">
+        <Point>
+          <Value type="y">12345</Value>
+        </Point>
+      </Series>
+    </ChartData>
